@@ -3,13 +3,13 @@
  }
 
  function regxk() {
-     window.open('http://18l40.com/qToORQH');
+     window.open('https://www.gw9thc.vip:9063/register/?agent_code=50285350');
  }
 
  function regml() {
-     window.open('http://oaqk3.com/ZpL61LD');
+     window.open('https://www.64vojq.vip:6001/register18408/?i_code=338955492');
  }
 
  function regly() {
-     window.open('http://axksh.com/NWFvguR');
+     window.open('https://www.ylsvq5.vip:9153/register26217/?i_code=6800450');
  }
