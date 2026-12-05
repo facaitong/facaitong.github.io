@@ -3,13 +3,13 @@
  }
 
  function regxk() {
-     window.open('http://3bwem.com/S7Hx7FF');
+     window.open('http://18l40.com/qToORQH');
  }
 
  function regml() {
-     window.open('http://18l40.com/NRpMJ1g');
+     window.open('http://oaqk3.com/ZpL61LD');
  }
 
  function regly() {
-     window.open('http://fwfjo.com/FfH302B');
+     window.open('http://axksh.com/NWFvguR');
  }
