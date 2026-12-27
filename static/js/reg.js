@@ -7,9 +7,9 @@
  }
 
  function regml() {
-     window.open('https://www.nv3zak.vip:6510/register20294/?i_code=338955492');
+     window.open('https://www.cdvjt2.vip:9122/register46572/?i_code=338955492');
  }
 
  function regly() {
-     window.open('https://www.ylsvq5.vip:9153/register26217/?i_code=6800450');
+     window.open('https://www.02m56t.vip:2701/register12520/?i_code=6800450');
  }
